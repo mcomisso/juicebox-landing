@@ -5,12 +5,14 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <meta name="description"
-            content="JuiceBox - Never forget to charge your devices again. Smart battery tracking for all your rechargeable devices.">
-        <meta property="og:title" content="JuiceBox - Smart Battery Tracking for iOS">
+            content="Track charges and battery replacements on iPhone and iPad. Get reminders for your devices and check compatible Apple Home accessories.">
+        <meta property="og:title" content="JuiceBox - Battery Reminders">
         <meta property="og:description"
-            content="Never forget to charge your devices again. Smart battery tracking with HomeKit integration.">
-        <meta property="og:url" content="https://getjuicebox.app">
-        <title>JuiceBox - Smart Battery Tracking for iOS</title>
+            content="See what needs charging next. Track up to five devices for free.">
+        <meta property="og:url" content="https://juicebox.mcsoftware.dev/">
+        <meta property="og:image" content="https://juicebox.mcsoftware.dev/imagebox.png">
+        <link rel="canonical" href="https://juicebox.mcsoftware.dev/">
+        <title>JuiceBox - Battery Reminders</title>
         <style>
             * {
                 margin: 0;
@@ -393,7 +395,7 @@
                     font-size: 32px;
                 }
 
-                .nav-links {
+                .nav-links li:not(.support-link) {
                     display: none;
                 }
 
@@ -436,6 +438,7 @@
                     <li><a href="#features">Features</a></li>
                     <li><a href="#benefits">Benefits</a></li>
                     <li><a href="#tech">Technology</a></li>
+                    <li class="support-link"><a href="#support">Support</a></li>
                 </ul>
             </nav>
         </header>
@@ -446,9 +449,9 @@
                 <div class="hero-icon">
                     <img src="imagebox.png" alt="JuiceBox App Icon">
                 </div>
-                <h1>Never Forget to <span class="highlight">Charge</span><br>Your Devices Again</h1>
-                <p>Smart battery tracking for all your rechargeable devices. Get predictive notifications, track charge
-                    cycles, and integrate with HomeKit.</p>
+                <h1>See what needs <span class="highlight">charging</span> next</h1>
+                <p>Log a charge for your headphones or a battery change for the remote.
+                    JuiceBox keeps a history for each device and reminds you when it is due again.</p>
                 <div class="cta-buttons">
                     <a href="https://apps.apple.com/app/apple-store/id6754861521" class="btn btn-primary">
                         <span>Download on App Store</span>
@@ -465,21 +468,20 @@
                 <div class="features-grid">
                     <div class="feature-card">
                         <div class="feature-icon">🔮</div>
-                        <h3>Smart Predictions</h3>
-                        <p>Advanced algorithms analyze your charging patterns to predict when devices need attention.
-                            Get accurate estimates based on historical data.</p>
+                        <h3>Battery estimates</h3>
+                        <p>Tell JuiceBox how long a charge usually lasts. As you log more charges, JuiceBox
+                            uses the gaps between them to estimate the next date.</p>
                     </div>
                     <div class="feature-card">
                         <div class="feature-icon">🔔</div>
-                        <h3>Intelligent Reminders</h3>
-                        <p>Never miss a charge with customizable notifications. Set reminders based on battery
-                            percentage or days remaining.</p>
+                        <h3>Reminders</h3>
+                        <p>Choose how early you want a reminder for each device.</p>
                     </div>
                     <div class="feature-card">
                         <div class="feature-icon">🏠</div>
-                        <h3>HomeKit Integration</h3>
-                        <p>Automatically sync battery levels from your HomeKit accessories. Monitor smart home devices
-                            alongside your other batteries.</p>
+                        <h3>Apple Home</h3>
+                        <p>Import compatible accessories from Apple Home. Some report a battery percentage,
+                            others only send a low battery warning.</p>
                     </div>
                     <div class="feature-card">
                         <div class="feature-icon">📊</div>
@@ -496,8 +498,7 @@
                     <div class="feature-card">
                         <div class="feature-icon">📈</div>
                         <h3>Track Charge History</h3>
-                        <p>Complete charge cycle history for every device. Analyze patterns and optimize battery
-                            lifecycle management.</p>
+                        <p>Check when you last charged a device or replaced its batteries.</p>
                     </div>
                 </div>
             </div>
@@ -510,7 +511,7 @@
                 <div class="benefits-grid">
                     <div class="benefit-item">
                         <div class="benefit-check">✓</div>
-                        <p><strong>100% Privacy-Focused</strong> - All data stored locally on your device</p>
+                        <p><strong>iCloud sync</strong> - JuiceBox saves records on your device and syncs them through iCloud when available.</p>
                     </div>
                     <div class="benefit-item">
                         <div class="benefit-check">✓</div>
@@ -522,11 +523,11 @@
                     </div>
                     <div class="benefit-item">
                         <div class="benefit-check">✓</div>
-                        <p><strong>No Internet Required</strong> - Works completely offline</p>
+                        <p><strong>Offline logging</strong> - Log charges offline. Sync and sharing need a connection.</p>
                     </div>
                     <div class="benefit-item">
                         <div class="benefit-check">✓</div>
-                        <p><strong>Regular Updates</strong> - Actively maintained with new features</p>
+                        <p><strong>Five devices free</strong> - A single purchase unlocks unlimited devices. No subscription.</p>
                     </div>
                 </div>
             </div>
@@ -544,7 +545,7 @@
                     <div class="tech-badge">SwiftData</div>
                     <div class="tech-badge">WidgetKit</div>
                     <div class="tech-badge">HomeKit</div>
-                    <div class="tech-badge">iOS 18.0+</div>
+                    <div class="tech-badge">JuiceBox 2.0 requires iOS 26 or iPadOS 26 or later</div>
                     <div class="tech-badge">Strict Concurrency</div>
                 </div>
             </div>
@@ -553,20 +554,24 @@
         <!-- CTA Section -->
         <section class="cta-section">
             <div class="container">
-                <h2>Ready to Take Control?</h2>
-                <p>Start tracking your batteries smarter today</p>
+                <h2>Start with five devices for free</h2>
+                <p>Track a charge or a battery replacement on your iPhone or iPad.</p>
                 <a href="https://apps.apple.com/app/apple-store/id6754861521" class="btn btn-primary">Download Now</a>
             </div>
         </section>
 
         <!-- Footer -->
-        <footer>
+        <footer id="support">
             <div class="container">
-                <p>&copy; 2025 MC Software Ltd. All rights reserved.</p>
+                <h2>JuiceBox support</h2>
+                <p>For help, email <a href="mailto:matteo@mcsoftware.dev">matteo@mcsoftware.dev</a>.
+                    Include your device model, system version and JuiceBox version.</p>
                 <p>
-                    <a href="https://getjuicebox.app">getjuicebox.app</a> |
-                    <a href="mailto:support@mcsoftware.com">Contact</a>
+                    <a href="https://juicebox.mcsoftware.dev/">juicebox.mcsoftware.dev</a> |
+                    <a href="privacy.html">Privacy Policy</a> |
+                    <a href="terms.html">Terms and Conditions</a>
                 </p>
+                <p>&copy; 2026 MC Software Ltd. All rights reserved.</p>
             </div>
         </footer>
     </body>
